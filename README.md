@@ -77,7 +77,6 @@ Institution: Batangas State University – The National Engineering University
 ```text
 Ambag/
 ├── android/
-├── ios/
 ├── lib/
 │   ├── main.dart
 │   ├── home_screen.dart
